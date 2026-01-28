@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -g
+CFLAGS = -g -ffreestanding -nostartfiles
 TARGET = main
 .DEFAULT_GOAL = $(TARGET)
 
