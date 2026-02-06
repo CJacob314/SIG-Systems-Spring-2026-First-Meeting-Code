@@ -1,2 +1,4 @@
-This program builds and runs, printing the message before getting killed by a SIGSEGV.
+This program builds and runs, printing the message and successfully exiting with no dynamic loader or libc to speak of.
+
+It also happens to be a lot smaller! Why might this be?
 
